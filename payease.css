@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #071225;
+}
+.head {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 20px;
+  padding: 20px 30px;
+  background-color: #030b18;
+}
+.service {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.logo {
+  color: #ffffff;
+}
+.logo span {
+  color: #2196f3;
+}
+div a.active {
+  background-color: #0b3b78;
+  padding: 2px;
+  border-radius: 5px;
+}
+div a {
+  color: #ffffff;
+}
+.payment p {
+  color: #94a3b8;
+}
+.payment {
+  color: #ffffff;
+}
+.payment h1 {
+  color: #ffffff;
+}
+.wallet {
+  background-color: #0d2040;
+  display: grid;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  padding: 10px;
+}
+.wallet p {
+  color: #94a3b8;
+}
+.wallet h2 {
+  color: #ffffff;
+}
+.wallet a {
+  color: #2196f4;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-areas:
+    "grid1"
+    "data"
+    "grid3"
+    "grid4"
+    "grid5";
+  gap: 10px;
+}
+.grid1 {
+  grid-area: grid1;
+  background-color: #0d1930;
+  text-align: center;
+  color: #ffffff;
+  padding: 5px;
+  margin: 5px;
+  border-radius: 10px;
+}
+.grid1 h1 {
+  font-size: 30px;
+}
+.data {
+  grid-area: data;
+  background-color: #0d1930;
+  text-align: center;
+  color: #ffffff;
+  padding: 5px;
+  margin: 5px;
+  border-radius: 10px;
+}
+.grid3 {
+  grid-area: grid3;
+  background-color: #0d1930;
+  text-align: center;
+  color: #ffffff;
+  padding: 5px;
+  margin: 5px;
+  border-radius: 10px;
+}
+.grid4 {
+  grid-area: grid4;
+  background-color: #0d1930;
+  text-align: center;
+  color: #ffffff;
+  padding: 5px;
+  margin: 5px;
+  border-radius: 10px;
+}
+.grid5 {
+  grid-area: grid5;
+  background-color: #0d1930;
+  text-align: justify;
+  color: #ffffff;
+  padding: 5px;
+  margin: 5px;
+  border-radius: 10px;
+}
+@media (min-width: 400px) {
+  .grid1 {
+    grid-area: 1 / span 6;
+  }
+  .data {
+    grid-area: 2 / span 6;
+  }
+  .grid3 {
+    grid-area: 3 / span 6;
+  }
+  .grid4 {
+    grid-area: 4 / span 6;
+  }
+  .grid5 {
+    grid-area: 5 / span 6;
+  }
+}
+@media (min-width: 576px) {
+  .grid1 {
+    grid-area: 1 / span 3;
+  }
+  .data {
+    grid-area: 1 / span 3;
+  }
+  .grid3 {
+    grid-area: 2 / span 3;
+  }
+  .grid4 {
+    grid-area: 2 / span 3;
+  }
+  .grid5 {
+    grid-area: 3 / span 6;
+  }
+}

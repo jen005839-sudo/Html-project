@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="ass.css" />
+  </head>
+  <body class="reg-body">
+    <h2>The Academy Hub</h2>
+    <fieldset>
+      <legend class="student-form">The student Info</legend>
+      <form action="#" method="post">
+        <label class="student-method" for="Student Email">My Email:</label>
+        <input
+          type="text"
+          value="Yadebayo30@gmail.com"
+          id="Email"
+          placeholder="enter your email"
+        />
+        <label class="student-method" for="Student Name"
+          >Names of student:</label
+        >
+        <input type="text" id="Name" placeholder="enter your name" />
+        <label for="Studnet Email"></label>
+        <p class="method">Preferred contact_method</p>
+        <label for="" class="method-contact"
+          ><input
+            type="radio"
+            name="contact_method"
+            value="email"
+            checked
+          />email</label
+        >
+        <label for="" class="method-contact"
+          ><input
+            type="radio"
+            name="contact_method"
+            value="name"
+            placeholder="enter your name"
+          />name</label
+        >
+        <br />
+        <label for="Year" class="label">Garduation Year</label>
+        <select name="Year" id="year">
+          <option value="year"></option>
+          <option value="2024">2024</option>
+          <option value="2025">2025</option>
+          <option value="2026">2026</option>
+        </select>
+        <label for="bio" class="bio">Personal Bio</label>
+        <textarea name="bio" id="bio" rows="6" required></textarea>
+        <button type="Register">Submit</button>
+      </form>
+    </fieldset>
+    <a href="Ass.html">Go back home</a>
+  </body>
+</html>

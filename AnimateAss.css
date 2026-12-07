@@ -1,0 +1,49 @@
+.Project-card {
+  box-shadow: 8px 8px 8px 0 rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  background-color: aquamarine;
+  padding: 10px;
+}
+.Project-card:hover {
+  transform: scale(1.03);
+  box-shadow: 8px 5px 5px 0 rgba(10, 7, 7, 0.966);
+}
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+#page-title {
+  animation: fadein 5s infinite;
+  background-color: blue;
+}
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.badge {
+  display: inline-block;
+  background-color: blue;
+  padding: 8px 5px;
+  animation: pulse 2s infinite ease-in-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  #page title,
+  .badge {
+    animation: none;
+  }
+}
+.Project-card:focus-visible {
+  outline: 3px solid red;
+  outline-offset: 4px;
+}

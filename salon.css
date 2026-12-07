@@ -1,0 +1,124 @@
+:root {
+  /*color*/
+  --primary-color: #49372f;
+  --secondary-color: #b89561;
+  --background-color: #e8dccb;
+  --text-color: #49372f;
+  --accent-color: #d2bca5;
+
+  --font: Georgia, serif;
+  --body-font: Arial, sans-serif;
+  --font-size: 20px;
+  --font-weight: 30px;
+}
+body {
+  background-color: var(--background-color);
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background-color: var(--primary-color);
+  border: 10px;
+  padding: 30px 20px;
+  font-family: var(--body-font);
+  color: var(--background-color);
+}
+.header h2 {
+  margin: 0;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--body-font);
+}
+.text p {
+  font-family: var(--font);
+}
+.header span {
+  color: #b76e79;
+  font-weight: bold;
+  font-family: var(--body-font);
+  font-size: 45px;
+}
+.text p {
+  font-family: var(--font);
+}
+.book {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.btn {
+  color: #333;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+.visit {
+  text-decoration: none;
+  color: #333;
+  margin-bottom: 10px;
+}
+.img {
+  text-align: center;
+  display: flex;
+  gap: 20px;
+}
+.img img {
+  width: 48%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+@media (max-width: 600px) {
+  .img img {
+    height: 200px;
+  }
+}
+.find {
+  background-color: #d2bca5;
+  color: var(--text-color);
+  padding: 10px 20px;
+  margin-top: 10px;
+  font-family: var(--body-font);
+  animation: fadein 5s infinite;
+}
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.hours {
+  list-style: none;
+  padding: 0;
+  max-width: 400px;
+}
+.hours li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+.hrs {
+  background-color: #f8efe6;
+  color: var(--text-color);
+  padding: 10px;
+  font-family: var(--body-font);
+}
+.cont {
+  background-color: #d2bca5;
+  color: var(--primary-color);
+  padding: 10px 20px;
+  justify-content: end;
+  font-family: var(--body-font);
+}
+option {
+  color: var(--primary-color);
+  font-family: var(--font);
+}

@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+#world {
+  color: red;
+}
+.Hello {
+  color: black;
+}
+div {
+  padding: 20px;
+  border: 2px solid black;
+  margin: 10px;
+  color: red;
+  width: 100px;
+}
+span {
+  display: inline-block;
+  border: 2px solid black;
+  padding: 10px;
+  width: 300px;
+}
+img {
+  aspect-ratio: 16/9;
+  height: auto;
+  max-width: 100%;
+  object-fit: cover;
+  margin: 10px;
+}
+.id-course {
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.list-class {
+  border: 2px solid black;
+  margin: 10px;
+}

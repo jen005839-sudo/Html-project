@@ -1,0 +1,173 @@
+:root {
+  --main-color: #d4a017;
+  --background-color: #f0bbbb;
+  --text-color: #222;
+  --card-color: #fff;
+  /* font*/
+  --font-family: arial, sans-serif;
+  --font-size: 5px /* spacing */ --spacing-small: 10px;
+  --spacing-medium: 20px;
+  --spacing-large: 30px;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  background: var(--background-color);
+  font-family: var(--font-family);
+  color: var(--text-color);
+}
+.header {
+  background: var(--card-color);
+  border-radius: 10px;
+  padding: 5px;
+  margin: 5px;
+  position: sticky;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  z-index: 10;
+  top: 0;
+}
+.para {
+  color: var(--main-color);
+}
+nav a {
+  color: var(--text-color);
+  text-decoration: none;
+  font-size: var(--font-size);
+}
+.navv {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+a:hover {
+  color: var(--main-color);
+}
+nav a.home {
+  background-color: var(--text-color);
+  color: var(--main-color);
+  padding: 3px;
+  margin: 3px;
+}
+.Project-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.Project-card {
+  background-color: var(--card-color);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  text-align: center;
+  font-size: var(--font-size);
+  padding: 10px 20px;
+}
+.Project-card:hover {
+  transform: translateX(-5px);
+  background-color: var(--text-color);
+  color: var(--card-color);
+}
+@media (max-width: 600px) {
+  .Project-card {
+    grid-template-columns: 1fr;
+  }
+}
+.Project-card:has(a) {
+  border: 2px solid var(--main-color);
+}
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background-color: #222;
+    --text-color: #fff;
+    --card-color: #333;
+  }
+}
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.Project-card {
+  animation: fadein 5s infinite;
+  background-color: var(--main-color);
+  color: var(--text-color);
+}
+form {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+form label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-color);
+}
+form button {
+  background-color: var(--main-color);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+}
+form input:focus-visible,
+form select:focus-visible {
+  outline: 2px solid var(--main-color);
+  outline-offset: 2px;
+}
+form button:hover {
+  opacity: 0.7;
+  transition: opacity 0.4s ease;
+}
+@media (mim-widt: 600px) {
+  form {
+    width: 100%;
+    padding: 10px;
+  }
+}
+.project-grid {
+  display: flex;
+  gap: 20px;
+}
+.project-class {
+  display: flex;
+  gap: 10px;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-areas:
+    "pj1"
+    "pj2"
+    "pj3";
+}
+.pj1 {
+  grid-area: pj1;
+  background-color: var(--main-color);
+  padding: 10px;
+  text-align: center;
+}
+.pj2 {
+  grid-area: pj2;
+  background-color: var(--main-color);
+  padding: 10px;
+  text-align: center;
+}
+.pj3 {
+  grid-area: pj3;
+  background-color: var(--main-color);
+  padding: 10px;
+  text-align: center;
+}
+.media {
+  padding-top: 10px;
+  gap: 10px;
+  display: flex;
+}

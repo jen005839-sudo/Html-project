@@ -1,0 +1,63 @@
+style {
+  box-sizing: 0;
+  margin: o;
+  padding: o;
+}
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  background: #f4f4f9;
+  height: 2000px;
+  padding-top: 60px;
+}
+.navbar {
+  background: #333;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+.container {
+  max-width: 800px;
+  margin: 40px;
+  padding: 20px;
+}
+.card {
+  background: rgb(214, 154, 154);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 40px auto;
+  position: relative;
+}
+.badge {
+  background: #ff4767;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: o.8rem;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+.layout {
+  display: flex;
+  gap: 20px;
+}
+.main-content {
+  background: rgb(228, 148, 148);
+  padding: 20px;
+  height: 800px;
+  border-radius: 8px;
+}
+.sidebar {
+  flex: 1;
+  background: #b7ceeb;
+  padding: 20px;
+  border-radius: 8px;
+  height: 200px;
+  position: sticky;
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="/action.php" method="post">
+      <fieldset>
+        <legend>Get in touch</legend>
+
+        <label for="name">My name</label>
+        <input type="name" />
+        <br />
+        <label for="email">My email</label>
+        <input type="mail" name="" value="Mymail@gmail.com" />
+        <p>Preferred Contact Method:</p>
+        <label for=""
+          ><input
+            type="radio"
+            name="contact_method"
+            value="email"
+            checked
+          />Email</label
+        >
+        <label for=""
+          ><input type="radio" name="contact_method" value="name" />Name</label
+        >
+        <br />
+        <label for="reason">reason for contact</label>
+        <select name="reason" id="reason">
+          <option value="Please choose an option"></option>
+          <option value="Job">Job opportunity</option>
+          <option value="Collab">Collaboration</option>
+          <option value="Hi">Just saying hi</option>
+        </select>
+        <button type="submit">Send message</button>
+      </fieldset>
+    </form>
+  </body>
+</html>

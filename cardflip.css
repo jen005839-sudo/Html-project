@@ -1,0 +1,44 @@
+.container {
+  width: 200px;
+  height: 250px;
+  border: 1px solid lightgray;
+  perspective: 600px;
+}
+.card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: transform 1s;
+  transform-style: preserve-3d;
+}
+.face {
+  text-align: center;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  backface-visibility: hidden;
+}
+.front {
+  background: green;
+}
+.back {
+  background: red;
+  transform: rotateX(180deg);
+}
+.container:hover .card {
+  transform: rotateX(180deg);
+}
+.form {
+  height: 100px;
+  width: 100px;
+  background-color: red;
+  transition: width 3s;
+}
+.form:hover {
+  width: 400px;
+}
+.tran {
+  padding: 10px;
+  margin: 10px;
+  color: azure;
+}

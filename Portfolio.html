@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MMAutos</title>
+    <link rel="stylesheet" href="portfolio.css" />
+    <link rel="icon" href="clarity--auto-solid.svg" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h2 class="head">Mr Money Autos</h2>
+        <div class="contain">
+          <a href="">Available Cars</a>
+          <a href="">About Us</a>
+          <a href="">Contact Us</a>
+        </div>
+      </div>
+      <main>
+        <section class="start">Welcome to Mr Money Autos</section>
+        <p id="question">
+          Find quality cars at affordable price.Your satisfaction is our
+          priority
+        </p>
+        <div class="car-container">
+          <img src="images.jpg" alt="cam2018" width="300" />
+          <img src="camrycam.webp" alt="cam2021" width="300" />
+          <img src="Cam20202.webp" alt="cam2020" width="300" />
+          <img src="images (1).jpg" alt="cam2019" width="300" />
+          <a href="https://MMAutos">MMAutos</a>
+        </div>
+        <section>
+          <h3>Why choose Mr Money Autos?</h3>
+          <p>
+            We offer quality cars,fair prices, and reliable services you can
+            trust
+          </p>
+        </section>
+      </main>
+      <fieldset>
+        <legend>Contact info</legend>
+        <form action="action/php" method="get">
+          <label for="name">name:</label>
+          <input type="name" />
+          <br />
+          <label for="email">mail:</label>
+          <input type="email" value="MMAutos@gmail.com " id="email" />
+          <p>Preferred contact method:</p>
+          <label for=""
+            ><input
+              type="radio"
+              name="Preferred contact method"
+              value="name"
+              checked
+            />name</label
+          >
+          <label for=""
+            ><input
+              type="radio"
+              name="Preferred contact method"
+              value="email"
+            />mail</label
+          >
+        </form>
+      </fieldset>
+      <select name="List of cars" id="Cars">
+        <option value="List of cars"></option>
+        <option value="Toyota Camry">Cam</option>
+        <option value="Toyota corrola">Corrola</option>
+        <option value="Honda accord">Honda</option>
+        <option value="Benz">Benz</option>
+      </select>
+      <label for="Bio">Personal bio</label>
+      <textarea name="bio" id="bio" rows="6" checked></textarea>
+    </header>
+    <button type="submit">Submit</button>
+  </body>
+</html>

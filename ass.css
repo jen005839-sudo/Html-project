@@ -1,0 +1,83 @@
+.header {
+  color: blueviolet;
+}
+a {
+  color: black;
+}
+.student-form {
+  color: red;
+}
+.student-method {
+  color: red;
+}
+input {
+  color: rgb(255, 0, 0);
+}
+.list-html {
+  color: yellow;
+}
+.intro-class {
+  color: bisque;
+  font-size: 20px;
+}
+#question:hover {
+  background-color: blue;
+  font-size: 30px;
+}
+#courses:hover {
+  color: yellow;
+  background-color: blue;
+}
+#courses + ol li {
+  color: yellow;
+}
+.method {
+  color: blue;
+}
+.contact_mehtod {
+  color: blue;
+}
+.label {
+  color: blue;
+}
+.bio {
+  color: blue;
+}
+.method-contact:hover {
+  color: blue;
+}
+input::placeholder {
+  color: red;
+}
+.reg-body {
+  background-color: rgb(201, 185, 216);
+}
+body {
+  color: blueviolet;
+}
+.acad {
+  color: red;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  margin-top: 2%;
+}
+li > a {
+  color: red;
+  text-align: justify;
+}
+.cap {
+  color: red;
+  text-align: center;
+  margin: auto;
+  padding: 2%;
+}
+tr > th {
+  color: rgba(0, 0, 0, 0.9);
+  text-align: justify;
+}
+img {
+  height: auto;
+  aspect-ratio: 16/9;
+  max-width: 100%;
+  object-fit: cover;
+}

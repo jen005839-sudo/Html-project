@@ -1,0 +1,91 @@
+body {
+  background-color: #171717;
+}
+.container {
+  display: flex;
+  justify-content: space-between;
+  background-color: #010813;
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+.contain {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+@keyframes Animation {
+  from {
+    color: aqua;
+  }
+  to {
+    color: orangered;
+  }
+}
+
+.contain > a {
+  color: #d1d1d1;
+  animation-name: Animation;
+  animation-iteration-count: infinite;
+  animation-duration: 5s;
+  font-size: 15px;
+  position: relative;
+}
+.head {
+  color: white;
+}
+.start {
+  color: #d1d1d1;
+  padding: 0.5%;
+  text-align: justify;
+}
+#question {
+  color: #171717;
+  background-color: #d1d1d1;
+  padding: 5px;
+  border: 1.2px solid black;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  text-align: center;
+  position: sticky;
+  animation-name: myAnimation;
+  position: relative;
+  animation-iteration-count: infinite;
+  animation-duration: 3s;
+}
+@keyframes myAnimation {
+  from {
+    background-color: orange;
+  }
+  to {
+    background-color: orangered;
+  }
+}
+img {
+  height: auto;
+  aspect-ratio: 16/9;
+  max-width: 100%;
+  object-fit: cover;
+  margin: 0.1%;
+}
+legend {
+  color: #d1d1d1;
+  text-align: justify;
+}
+form {
+  color: #d1d1d1;
+}
+section {
+  color: #ffffff;
+}
+label {
+  color: #ffffff;
+}
+.car-container {
+  display: flex;
+  gap: 2px;
+}
+button {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+}

@@ -1,0 +1,32 @@
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header header header header header"
+    "menu main main main main right"
+    "menu footer footer footer footer footer";
+  background-color: dodgerblue;
+  padding: 5px;
+  gap: 5px;
+}
+.container div {
+  background-color: #1f1f1f;
+  color: #000;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+}
+.items1 {
+  grid-area: header;
+}
+.items2 {
+  grid-area: menu;
+}
+.items3 {
+  grid-area: main;
+}
+.items4 {
+  grid-area: right;
+}
+.items5 {
+  grid-area: footer;
+}

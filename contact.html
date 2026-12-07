@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h2 class="para">My Portfolio</h2>
+      <nav class="navv">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <section class="project-sec">
+      <h2>Contact me:</h2>
+      <form method="post">
+        <label for="name">Name:</label>
+        <input
+          type="Name"
+          id="name"
+          placeholder="Enter your name"
+          name="name"
+        />
+        <br />
+        <label for="email">Mail:</label>
+        <input type="Mail" placeholder="Enter your email" id="email" />
+        <p>Preferred contact method:</p>
+        <label for=""
+          ><input
+            type="radio"
+            name="contact_method"
+            value="email"
+            checked
+          />Email</label
+        >
+        <label for=""
+          ><input type="radio" name="contact_method" value="name" />Name</label
+        >
+        <br />
+        <label for="reason" class="project-reason">Reason for contact</label>
+        <select name="reason" id="reason">
+          <option value="Please choose an option"></option>
+          <option value="Job">Html</option>
+          <option value="Collab">Java</option>
+          <option value="Hi">CSS</option>
+        </select>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+    <a href="index.html">Go back home</a>
+  </body>
+</html>
